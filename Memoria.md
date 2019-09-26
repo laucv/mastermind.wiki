@@ -1,1 +1,1 @@
-Welcome to the mastermind wiki!
+En la primera versión del código se puede ver que no es para nada mantenible ya que todo se encuentra en una misma clase.
