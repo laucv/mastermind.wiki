@@ -18,7 +18,7 @@ En la tercera iteración se empiezan a separar las distintas clases del juego Ma
 
 En la cuarta iteración se empieza a implementar una arquitectura Modelo-Vista-Controlador, realizando primero una separación Modelo-Vista y consiguiendo que el usuario no trabaje directamente con el usuario. Esta iteración todavía tiene problemas ya que si cambiamos de interfaz gráfica seguiríamos teniendo que realizar bastantes cambios.
 [Aquí cuarta versión del código](https://github.com/laucv/mastermind/tree/ModelView)
-![](https://github.com/laucv/mastermind/blob/master/images/diagramaClasesIteracion4.png)
+![](https://github.com/laucv/mastermind/blob/Model-View/diagramaClasesIteracion4.png)
 
 ***
 
