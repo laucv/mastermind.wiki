@@ -1,4 +1,4 @@
-En la primera versión del código se puede ver que no es para nada mantenible ya que todo se encuentra en dos clases totalmente dependientes la una de la otra. 
+En la primera versión del código se puede ver que no es para nada mantenible ya que todo se encuentra en dos clases totalmente dependientes la una de la otra. No tenemos posibilidad de reutilización, las clases tienen más de un motivo de cambio y cambiar una pequeña parte del código hace que todo deje de funcionar.
 [Aquí primera versión](https://github.com/laucv/mastermind/tree/iteration1)
 ![](https://raw.githubusercontent.com/laucv/mastermind/master/images/diagramaClasesIteracion1.png)
 
@@ -28,5 +28,6 @@ En la quinta iteración se separa definitivamente en una arquitectura Modelo-Vis
 
 ***
 
+Habiendo logrado en la versión anterior un MVC, en esta iteración se avanza hasta lograr la técnica de doble despacho. Con esto hemos conseguido no violar el Principio de Sustitución de Liskov, no incurrimos en cambios divergentes al tener una nueva rama (en el caso de que tuvieramos un nuevo controlador no tendríamos problemas al añadirlo y no duplicaríamos código de forma innecesaria) y no rompe el principio Open/Close.
 [Aquí sexta versión del código](https://github.com/laucv/mastermind/tree/MVC-doubleDispatching)
 ![](https://github.com/laucv/mastermind/blob/master/images/diagramaClasesMVC-DoubleDispatching.png)
