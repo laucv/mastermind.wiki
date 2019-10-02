@@ -25,3 +25,8 @@ En la cuarta iteración se empieza a implementar una arquitectura Modelo-Vista-C
 En la quinta iteración se separa definitivamente en una arquitectura Modelo-Vista-Controlador, consiguiendo independencia del modelo de los datos, con las vistas y los controladores que llevan la aplicación. 
 [Aquí quinta versión del código](https://github.com/laucv/mastermind/tree/MVC)
 ![](https://github.com/laucv/mastermind/blob/master/images/diagramaClasesMVC.png)
+
+***
+
+[Aquí sexta versión del código](https://github.com/laucv/mastermind/tree/MVC-doubleDispatching)
+![](https://github.com/laucv/mastermind/blob/master/images/diagramaClasesMVC-DoubleDispatching.png)
